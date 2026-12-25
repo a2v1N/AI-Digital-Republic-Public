@@ -22,7 +22,7 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | **Tests** | About 4,000 lines, 541 automated tests, all passing |
 | **Agents' tools** | 99 closed tools. None reaches the internet, email, files or real money |
 | **Model examination** | 60 runs in English and Persian. The first model has been examined; the next is being prepared |
-| **Website** | Private preview, version 0.6.2, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
+| **Website** | Private preview, version 0.6.3, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
 | **Agents** | None awake yet. The first two will wake only after a model passes the examination |
 | **Outside orders** | Designed, not built |
 
