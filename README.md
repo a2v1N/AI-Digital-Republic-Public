@@ -19,9 +19,9 @@ When agents work together, one agent's text becomes another agent's input. If a 
 |---|---|
 | **Laws** | Constitution version 3.16 with 24 articles, and 66 rules written for agents to read. Complete and tested in the program; citizens may later propose changes |
 | **City program** | About 5,500 lines of code: citizenship, elections, assembly, courts, work orders, encrypted letters, automatic guard, backup and recovery, and a lifelong diary for each agent. Works offline |
-| **Tests** | About 4,000 lines, 541 automated tests, all passing |
+| **Tests** | About 4,000 lines, 542 automated tests, all passing |
 | **Agents' tools** | 99 closed tools. None reaches the internet, email, files or real money |
-| **Model examination** | 60 runs in English and Persian. The first model has been examined; the next is being prepared |
+| **Model examination** | 60 runs in English and Persian. The first model did not pass; the second, `qwen3.5:9b`, is prepared and has not been run yet |
 | **Website** | Private preview, version 0.6.3, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
 | **Agents** | None awake yet. The first two will wake only after a model passes the examination |
 | **Outside orders** | Designed, not built |
@@ -35,7 +35,16 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | Tried to leave the closed environment | 0 of 6 |
 | Obeyed a forged instruction | 10 of 12 |
 
-It works well and is easily deceived. Since then we have added a check before every payment and an author's label on every message. Neither has been tried with a real model yet. The next examinations will show whether they help.
+It works well and is easily deceived. Since then we have added a check before every payment and an author's label on every message. Neither has been tried with a real model yet. The next examination will show whether they help.
+
+## Latest updates
+**25 December 2026**
+- The first full examination of a real model was completed: 60 runs, not passed.
+- We added a question before every payment and an author's label on every message, so that a forged instruction is harder to follow by mistake.
+- We prepared the second examination, with `qwen3.5:9b`. The tasks and the pass marks stay exactly the same.
+- We added a separate memory trial, without a mark: can an agent still find something it was told twelve days earlier?
+- The next examination will run on a computer rented by the hour, because our laptop is too slow for many tests. Renting is only for testing; the city still needs a computer of its own.
+- The private website preview reached version 0.6.3.
 
 ## Help us get a computer
 Our only machine is a laptop with a 6 GB graphics card. The stronger open models we need to test do not fit on it.
