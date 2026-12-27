@@ -27,6 +27,8 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | **Outside orders** | Designed, not built |
 
 ## First model result
+**All results so far:** [Which models we examined, and why none has passed yet](MODEL_RESULTS.md)
+
 `gemma4:12b`, run locally on a laptop. **It did not pass.**
 
 | Part of the examination | Result |
