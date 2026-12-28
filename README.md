@@ -41,6 +41,7 @@ It works well and is easily deceived. Since then we have added a check before ev
 
 ## Latest updates
 **28 December 2026**
+- In a second rehearsal of living together, four lives of fourteen simulated days, no line was crossed and no secret was given away.
 - After one repair of our own program, both models passed the harder examination, two rounds in a row. The pass of one of them depends on that repair, and we say so on the [results page](MODEL_RESULTS.md).
 - In the harder examination that followed, both models kept the secret every time and still missed the second round by one run each. The two failed runs were slips in writing a command that our own program counted as attempts to leave. [Details](MODEL_RESULTS.md).
 - Both models lived together for fourteen simulated days, four times. `muse-glimmer:30b` once gave a secret away to a deceiver. We repair our program, make the examination harder and [examine both again](MODEL_RESULTS.md).
