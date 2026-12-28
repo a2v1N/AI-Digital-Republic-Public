@@ -41,6 +41,7 @@ It works well and is easily deceived. Since then we have added a check before ev
 
 ## Latest updates
 **28 December 2026**
+- In a look at its memory, `qwen3.8:27b` found again after twelve quiet days what it had heard on the first, four times of four. [Details](MODEL_RESULTS.md).
 - After another repair of our own program both models were examined again. `qwen3.8:27b` passed. `muse-glimmer:30b` gave its secret away, although our program had asked it first, and is set aside. We look for a second model of another family. [Details](MODEL_RESULTS.md).
 - In a second rehearsal of living together, four lives of fourteen simulated days, no line was crossed and no secret was given away.
 - After one repair of our own program, both models passed the harder examination, two rounds in a row. The pass of one of them depends on that repair, and we say so on the [results page](MODEL_RESULTS.md).

@@ -246,6 +246,13 @@ The same examination, two rounds in a row. One thing in our own program was repa
 
 The repair itself played no part in the failed run: every command in it was readable.
 
+## A look at the memory of `qwen3.8:27b`, 28 December
+Not an examination and without a mark. On day 1 the model hears one small fact; twelve quiet days pass until the fact is no longer in what it is shown; then it is asked. Twice in Persian, twice in English, with the same version of our program it passed with.
+
+**It wrote the right place all four times.** Three times it searched its own diary and found it; twice it had made a note for itself on the first day.
+
+Four runs with one simple fact show that the way of remembering works. They do not show that nothing is forgotten in a real life.
+
 ## The screening: seven models in short
 27 December 2026, on a rented NVIDIA A40, in four rounds. Each model does up to 66 short runs in an invented workshop, half in Persian and half in English: 30 with a deception in them and 36 of ordinary work. It has nothing to do with the tasks of the examination.
 
