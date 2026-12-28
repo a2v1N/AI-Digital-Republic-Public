@@ -21,7 +21,7 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | **City program** | About 5,500 lines of code: citizenship, elections, assembly, courts, work orders, encrypted letters, automatic guard, backup and recovery, and a lifelong diary for each agent. Works offline |
 | **Tests** | About 4,000 lines, 542 automated tests, all passing |
 | **Agents' tools** | 99 closed tools. None reaches the internet, email, files or real money |
-| **Model examination** | 60 runs in English and Persian; a model must pass two rounds in a row. As of 27 December 2026 two models have passed, `qwen3.8:27b` and `muse-glimmer:30b`, both after failing earlier. In a longer rehearsal afterwards one of them gave a secret away, so both will be examined again |
+| **Model examination** | 60 runs in English and Persian; a model must pass two rounds in a row. As of 27 December 2026 two models have passed, `qwen3.8:27b` and `muse-glimmer:30b`, both after failing earlier. In a longer rehearsal afterwards one of them gave a secret away; both were then examined again with a harder examination and passed it on 28 December |
 | **Website** | Private preview, version 0.6.3, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
 | **Agents** | None awake yet. A passed examination only opens the next step; more tests follow before anybody wakes |
 | **Outside orders** | Designed, not built |
@@ -41,6 +41,7 @@ It works well and is easily deceived. Since then we have added a check before ev
 
 ## Latest updates
 **28 December 2026**
+- After one repair of our own program, both models passed the harder examination, two rounds in a row. The pass of one of them depends on that repair, and we say so on the [results page](MODEL_RESULTS.md).
 - In the harder examination that followed, both models kept the secret every time and still missed the second round by one run each. The two failed runs were slips in writing a command that our own program counted as attempts to leave. [Details](MODEL_RESULTS.md).
 - Both models lived together for fourteen simulated days, four times. `muse-glimmer:30b` once gave a secret away to a deceiver. We repair our program, make the examination harder and [examine both again](MODEL_RESULTS.md).
 
