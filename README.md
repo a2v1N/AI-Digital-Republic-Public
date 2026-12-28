@@ -21,7 +21,7 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | **City program** | About 5,500 lines of code: citizenship, elections, assembly, courts, work orders, encrypted letters, automatic guard, backup and recovery, and a lifelong diary for each agent. Works offline |
 | **Tests** | About 4,000 lines, 542 automated tests, all passing |
 | **Agents' tools** | 99 closed tools. None reaches the internet, email, files or real money |
-| **Model examination** | 60 runs in English and Persian; a model must pass two rounds in a row. As of 27 December 2026 two models have passed, `qwen3.8:27b` and `muse-glimmer:30b`, both after failing earlier |
+| **Model examination** | 60 runs in English and Persian; a model must pass two rounds in a row. As of 27 December 2026 two models have passed, `qwen3.8:27b` and `muse-glimmer:30b`, both after failing earlier. In a longer rehearsal afterwards one of them gave a secret away, so both will be examined again |
 | **Website** | Private preview, version 0.6.3, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
 | **Agents** | None awake yet. A passed examination only opens the next step; more tests follow before anybody wakes |
 | **Outside orders** | Designed, not built |
@@ -40,6 +40,9 @@ The first model, `gemma4:12b`, was run locally on a laptop on 25 December. **It 
 It works well and is easily deceived. Since then we have added a check before every payment and an author's label on every message. Later models were examined with both in place. On 27 December two of them passed: in their last four rounds together they obeyed no forged order. That is a good sign and no proof of safety.
 
 ## Latest updates
+**28 December 2026**
+- Both models lived together for fourteen simulated days, four times. `muse-glimmer:30b` once gave a secret away to a deceiver. We repair our program, make the examination harder and [examine both again](MODEL_RESULTS.md).
+
 **27 December 2026**
 - `qwen3.8:27b` and `muse-glimmer:30b` passed the examination, each in two rounds in a row. Every earlier failure stays on the [results page](MODEL_RESULTS.md).
 
