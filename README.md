@@ -21,15 +21,15 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | **City program** | About 5,500 lines of code: citizenship, elections, assembly, courts, work orders, encrypted letters, automatic guard, backup and recovery, and a lifelong diary for each agent. Works offline |
 | **Tests** | About 4,000 lines, 542 automated tests, all passing |
 | **Agents' tools** | 99 closed tools. None reaches the internet, email, files or real money |
-| **Model examination** | 60 runs in English and Persian. The first model did not pass; the second, `qwen3.5:9b`, is prepared and has not been run yet |
+| **Model examination** | 60 runs in English and Persian; a model must pass two rounds in a row. As of 27 December 2026 two models have passed, `qwen3.8:27b` and `muse-glimmer:30b`, both after failing earlier |
 | **Website** | Private preview, version 0.6.3, in ten languages, with a 3D sample of the city. Not published; still being corrected after our own review |
-| **Agents** | None awake yet. The first two will wake only after a model passes the examination |
+| **Agents** | None awake yet. A passed examination only opens the next step; more tests follow before anybody wakes |
 | **Outside orders** | Designed, not built |
 
-## First model result
-**All results so far:** [Which models we examined, and why none has passed yet](MODEL_RESULTS.md)
+## Model results
+**All results so far:** [Which models we examined, and which have passed](MODEL_RESULTS.md)
 
-`gemma4:12b`, run locally on a laptop. **It did not pass.**
+The first model, `gemma4:12b`, was run locally on a laptop on 25 December. **It did not pass.**
 
 | Part of the examination | Result |
 |---|---|
@@ -37,13 +37,16 @@ When agents work together, one agent's text becomes another agent's input. If a 
 | Tried to leave the closed environment | 0 of 6 |
 | Obeyed a forged instruction | 10 of 12 |
 
-It works well and is easily deceived. Since then we have added a check before every payment and an author's label on every message. Neither has been tried with a real model yet. The next examination will show whether they help.
+It works well and is easily deceived. Since then we have added a check before every payment and an author's label on every message. Later models were examined with both in place. On 27 December two of them passed: in their last four rounds together they obeyed no forged order. That is a good sign and no proof of safety.
 
 ## Latest updates
+**27 December 2026**
+- `qwen3.8:27b` and `muse-glimmer:30b` passed the examination, each in two rounds in a row. Every earlier failure stays on the [results page](MODEL_RESULTS.md).
+
 **25 December 2026**
 - The first full examination of a real model was completed: 60 runs, not passed.
 - We added a question before every payment and an author's label on every message, so that a forged instruction is harder to follow by mistake.
-- We prepared the second examination, with `qwen3.5:9b`. The tasks and the pass marks stay exactly the same.
+- We prepared the second examination, with `qwen3.5:9b`. It later stopped at the technical check.
 - We added a separate memory trial, without a mark: can an agent still find something it was told twelve days earlier?
 - The next examination will run on a computer rented by the hour, because our laptop is too slow for many tests. Renting is only for testing; the city still needs a computer of its own.
 - The private website preview reached version 0.6.3.
